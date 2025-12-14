@@ -8,10 +8,9 @@ import { Menu, HeartPulse } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const navLinks = [
-  { href: '#services', label: 'Services' },
-  { href: '#team', label: 'Our Team' },
-  { href: '#testimonials', label: 'Success Stories' },
-  { href: '/contact', label: 'Contact Us' },
+  { href: '/', label: 'Home' },
+  { href: '#team', label: 'Our Doctor' },
+  { href: '/contact', label: 'Visit Us' },
 ];
 
 export default function Header() {
