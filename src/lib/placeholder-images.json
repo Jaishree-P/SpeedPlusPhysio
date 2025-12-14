@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A physiotherapist helping a patient with leg exercises in a bright, modern clinic.",
+      "imageUrl": "https://images.unsplash.com/photo-1764314138160-5f04f4a50dae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaHlzaW90aGVyYXB5JTIwY2xpbmljfGVufDB8fHx8MTc2NTY4MDAwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "physiotherapy clinic"
+    },
+    {
+      "id": "service-sports-rehab",
+      "description": "An athlete receiving physiotherapy on their knee.",
+      "imageUrl": "https://images.unsplash.com/photo-1754941622117-97957c5d669b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjBwaHlzaW90aGVyYXB5fGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports physiotherapy"
+    },
+    {
+      "id": "service-post-op",
+      "description": "A patient learning to walk again with the help of a therapist.",
+      "imageUrl": "https://images.unsplash.com/photo-1564732122118-d9584c2b66dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3N0LW9wZXJhdGl2ZSUyMGNhcmV8ZW58MHx8fHwxNzY1NjgxNDI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "post-operative care"
+    },
+    {
+      "id": "service-neuro",
+      "description": "Therapist assisting a patient with neurological rehabilitation exercises.",
+      "imageUrl": "https://images.unsplash.com/photo-1716930138545-13de5eb3c5c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZXVyb2xvZ2ljYWwlMjBwaHlzaW90aGVyYXB5fGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neurological physiotherapy"
+    },
+    {
+      "id": "service-geriatric",
+      "description": "An elderly person doing light exercises with a physio.",
+      "imageUrl": "https://images.unsplash.com/photo-1591688535138-8b1995fe8891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnZXJpYXRyaWMlMjBwaHlzaW90aGVyYXB5fGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geriatric physiotherapy"
+    },
+    {
+      "id": "therapist-emily-carter",
+      "description": "Professional headshot of Dr. Emily Carter.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjU2NDY0MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "therapist-ben-adams",
+      "description": "Friendly headshot of Dr. Ben Adams.",
+      "imageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzY1NjgxNDI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "therapist-sarah-chen",
+      "description": "Professional headshot of Dr. Sarah Chen.",
+      "imageUrl": "https://images.unsplash.com/photo-1560073742-43ed2dc152aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjB3b21hbiUyMHNtaWxlfGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman smile"
+    },
+    {
+      "id": "testimonial-john-d",
+      "description": "Portrait of a happy, active man in his 30s.",
+      "imageUrl": "https://images.unsplash.com/photo-1663743629961-c6134ef1afc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXBweSUyMG1hbnxlbnwwfHx8fDE3NjU2MjY5MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy man"
+    },
+    {
+      "id": "testimonial-jane-s",
+      "description": "Portrait of a smiling woman in her 50s.",
+      "imageUrl": "https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzY1NTkyNzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "testimonial-mike-r",
+      "description": "Portrait of an elderly man enjoying an outdoor activity.",
+      "imageUrl": "https://images.unsplash.com/photo-1764173040188-8194f7738e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhY3RpdmUlMjBzZW5pb3J8ZW58MHx8fHwxNzY1NjgxNDI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "active senior"
+    }
+  ]
 }
