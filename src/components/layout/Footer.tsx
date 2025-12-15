@@ -1,8 +1,10 @@
 import Link from 'next/link';
 import { HeartPulse, Twitter, Facebook, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 export default function Footer() {
+  const whatsappLink = "https://wa.me/1234567890";
   return (
     <footer className="bg-secondary">
       <div className="container mx-auto px-4 py-12 md:px-6">
@@ -23,8 +25,8 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="/" className="text-muted-foreground hover:text-foreground">Home</Link></li>
               <li><Link href="#about-doctor" className="text-muted-foreground hover:text-foreground">Our Doctor</Link></li>
-              <li><Link href="/contact" className="text-muted-foreground hover:text-foreground">Visit Us</Link></li>
-              <li><Link href="/book-appointment" className="text-muted-foreground hover:text-foreground">Book Appointment</Link></li>
+              <li><Link href="#services" className="text-muted-foreground hover:text-foreground">Services</Link></li>
+              <li><a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">Book Appointment</a></li>
             </ul>
           </div>
           <div className="md:justify-self-end">
@@ -43,6 +45,9 @@ export default function Footer() {
               </Button>
               <Button variant="ghost" size="icon" asChild>
                 <a href="#" aria-label="Instagram"><Instagram className="h-5 w-5" /></a>
+              </Button>
+               <Button variant="ghost" size="icon" asChild>
+                <a href={whatsappLink} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><WhatsappIcon className="h-5 w-5" /></a>
               </Button>
             </div>
           </div>

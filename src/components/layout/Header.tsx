@@ -6,11 +6,12 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, HeartPulse } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '#about-doctor', label: 'Our Doctor' },
-  { href: '/contact', label: 'Visit Us' },
+  { href: '#services', label: 'Services' },
 ];
 
 export default function Header() {
@@ -26,6 +27,7 @@ export default function Header() {
   }, []);
 
   const closeMobileMenu = () => setMobileMenuOpen(false);
+  const whatsappLink = "https://wa.me/1234567890";
 
   return (
     <header
@@ -57,7 +59,10 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-4">
           <Button asChild className="hidden md:inline-flex rounded-full">
-            <Link href="/book-appointment">Book Appointment</Link>
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              <WhatsappIcon className="mr-2 h-5 w-5" />
+              Book via WhatsApp
+            </a>
           </Button>
           <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
             <SheetTrigger asChild>
@@ -87,7 +92,10 @@ export default function Header() {
                   ))}
                 </nav>
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/book-appointment" onClick={closeMobileMenu}>Book Appointment</Link>
+                  <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
+                     <WhatsappIcon className="mr-2 h-5 w-5" />
+                    Book via WhatsApp
+                  </a>
                 </Button>
               </div>
             </SheetContent>
