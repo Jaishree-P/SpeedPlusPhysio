@@ -18,10 +18,10 @@ export default function SplashScreen() {
       const switchTimer = setTimeout(() => {
         setCurrentSplash('logo');
         setAnimationClass('animate-zoom-in');
-      }, 500); // Corresponds to fade-out duration
+      }, 400); // Corresponds to fade-out duration
 
       return () => clearTimeout(switchTimer);
-    }, 1500); // Show header image for 1.5s
+    }, 800); // Show header image for 0.8s
 
     return () => clearTimeout(timer);
   }, []);
