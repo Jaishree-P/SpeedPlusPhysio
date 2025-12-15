@@ -8,12 +8,6 @@ import { Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
 
-const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '#branches', label: 'Our Branches' },
-  { href: '#about-doctor', label: 'Our Doctor' },
-];
-
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -49,18 +43,6 @@ export default function Header() {
           <Image src="/header-image.jpeg" alt="Header Image" width={150} height={50} className="object-contain" />
         </div>
 
-        <nav className="hidden items-center gap-6 md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-              prefetch={false}
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
         <div className="flex items-center gap-4">
           <Button asChild className="hidden md:inline-flex rounded-full">
             <Link href="/book-appointment">
@@ -85,18 +67,6 @@ export default function Header() {
                 <div className="my-4">
                   <Image src="/header-image.jpeg" alt="Header Image" width={150} height={50} className="mx-auto object-contain" />
                 </div>
-                <nav className="flex flex-col gap-4">
-                  {navLinks.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      className="text-lg font-medium text-muted-foreground transition-colors hover:text-foreground"
-                      onClick={closeMobileMenu}
-                    >
-                      {link.label}
-                    </Link>
-                  ))}
-                </nav>
                 <Button asChild size="lg" className="rounded-full">
                   <Link href="/book-appointment" onClick={closeMobileMenu}>
                     Book Appointment
