@@ -10,8 +10,8 @@ import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '#about-doctor', label: 'Our Doctor' },
   { href: '#branches', label: 'Our Branches' },
+  { href: '#about-doctor', label: 'Our Doctor' },
 ];
 
 export default function Header() {

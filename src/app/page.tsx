@@ -8,10 +8,10 @@ export default function Home() {
     <>
       <HeroSection />
       <AnimatedSection>
-        <AboutDoctorSection />
+        <BranchesSection />
       </AnimatedSection>
       <AnimatedSection>
-        <BranchesSection />
+        <AboutDoctorSection />
       </AnimatedSection>
     </>
   );
