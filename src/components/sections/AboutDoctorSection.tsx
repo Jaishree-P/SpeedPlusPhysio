@@ -24,12 +24,12 @@ const doctor = {
 };
 
 const InfoCard = ({ title, items, icon: Icon }: { title: string; items: string[]; icon: React.ElementType }) => (
-  <div className="rounded-lg border bg-card text-card-foreground p-4 h-full">
+  <div className="rounded-lg border bg-card text-card-foreground p-4 h-full shadow-sm">
     <div className="flex items-center gap-3 mb-3">
       <div className="bg-primary/10 p-2 rounded-full">
         <Icon className="h-5 w-5 text-primary" />
       </div>
-      <h3 className="font-headline text-lg font-semibold text-foreground">
+      <h3 className="font-headline text-lg font-semibold text-card-foreground">
         {title}
       </h3>
     </div>
@@ -47,19 +47,19 @@ const InfoCard = ({ title, items, icon: Icon }: { title: string; items: string[]
 
 export default function AboutDoctorSection() {
   return (
-    <section id="about-doctor" className="bg-background py-16 md:py-24">
+    <section id="about-doctor" className="bg-secondary/50 py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 items-start">
           
           <div className="lg:col-span-2 flex flex-col items-center lg:items-start text-center lg:text-left lg:sticky lg:top-24">
-             <Avatar className="h-40 w-40 border-4 border-primary/50 mb-4 shadow-lg">
+             <Avatar className="h-40 w-40 border-4 border-primary/20 mb-4 shadow-lg">
                 <AvatarImage
                   src="/photo.jpeg"
                   alt={doctor.name}
                 />
               <AvatarFallback>{doctor.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
             </Avatar>
-            <h2 className="font-headline text-3xl font-bold">{doctor.name}</h2>
+            <h2 className="font-headline text-3xl font-bold text-foreground">{doctor.name}</h2>
             <p className="text-primary font-medium text-md">{doctor.title}</p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
               {doctor.bio}

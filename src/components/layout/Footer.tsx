@@ -6,7 +6,7 @@ import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 export default function Footer() {
   const whatsappLink = "https://wa.me/1234567890";
   return (
-    <footer className="bg-secondary">
+    <footer className="bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-4 py-12 md:px-6">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col items-start">
@@ -23,9 +23,9 @@ export default function Footer() {
           <div className="md:justify-self-center">
             <h3 className="mb-4 text-lg font-semibold font-headline">Quick Links</h3>
             <ul className="space-y-2">
-              <li><Link href="/" className="text-muted-foreground hover:text-foreground">Home</Link></li>
-              <li><Link href="#about-doctor" className="text-muted-foreground hover:text-foreground">Our Doctor</Link></li>
-              <li><a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">Book Appointment</a></li>
+              <li><Link href="/" className="text-muted-foreground hover:text-primary">Home</Link></li>
+              <li><Link href="#about-doctor" className="text-muted-foreground hover:text-primary">Our Doctor</Link></li>
+              <li><a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">Book Appointment</a></li>
             </ul>
           </div>
           <div className="md:justify-self-end">
@@ -36,16 +36,16 @@ export default function Footer() {
               <p>Phone: (123) 456-7890</p>
             </div>
             <div className="mt-4 flex space-x-2">
-              <Button variant="ghost" size="icon" asChild>
+              <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>
                 <a href="#" aria-label="Twitter"><Twitter className="h-5 w-5" /></a>
               </Button>
-              <Button variant="ghost" size="icon" asChild>
+              <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>
                 <a href="#" aria-label="Facebook"><Facebook className="h-5 w-5" /></a>
               </Button>
-              <Button variant="ghost" size="icon" asChild>
+              <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>
                 <a href="#" aria-label="Instagram"><Instagram className="h-5 w-5" /></a>
               </Button>
-               <Button variant="ghost" size="icon" asChild>
+               <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><WhatsappIcon className="h-5 w-5" /></a>
               </Button>
             </div>

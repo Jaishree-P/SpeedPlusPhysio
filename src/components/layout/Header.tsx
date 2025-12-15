@@ -49,7 +49,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+              className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
               prefetch={false}
             >
               {link.label}
@@ -83,7 +83,7 @@ export default function Header() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="text-lg font-medium text-foreground/80 transition-colors hover:text-foreground"
+                      className="text-lg font-medium text-muted-foreground transition-colors hover:text-foreground"
                       onClick={closeMobileMenu}
                     >
                       {link.label}
