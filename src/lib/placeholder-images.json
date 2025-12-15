@@ -9,7 +9,7 @@
     {
       "id": "header-image",
       "description": "Header image for the website",
-      "imageUrl": "/header-image.jpeg",
+      "imageUrl": "/header-image.png",
       "imageHint": "header"
     },
     {
