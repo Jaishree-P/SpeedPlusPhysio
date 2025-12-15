@@ -1,20 +1,30 @@
+
+"use client";
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-
-export const metadata: Metadata = {
-  title: 'Speed Plus Physiotherapy',
-  description: 'Professional physiotherapy services to help you recover faster. We specialize in sports injuries, post-operative care, and more.',
-};
+import { useState, useEffect } from 'react';
+import SplashScreen from '@/components/layout/SplashScreen';
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -34,10 +44,13 @@ export default function RootLayout({
           'min-h-screen bg-background font-body text-foreground antialiased'
         )}
       >
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
-        <Toaster />
+        {loading && <SplashScreen />}
+        <div className={cn(loading ? 'opacity-0' : 'opacity-100 transition-opacity duration-500')}>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+          <Toaster />
+        </div>
       </body>
     </html>
   );
