@@ -39,7 +39,7 @@ export default function TestimonialsSection() {
             Patient Success Stories
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Hear from those who have experienced the Speed Plus difference.
+            Hear from those who have experienced the Speed Plus Physiotherapy difference.
           </p>
         </div>
         <Carousel

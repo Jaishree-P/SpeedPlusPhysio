@@ -6,7 +6,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Speed Plus Physio',
+  title: 'Speed Plus Physiotherapy',
   description: 'Professional physiotherapy services to help you recover faster. We specialize in sports injuries, post-operative care, and more.',
 };
 

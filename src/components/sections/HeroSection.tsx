@@ -26,7 +26,7 @@ export default function HeroSection() {
             Move Freely, Live Fully
           </h1>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-white/90 md:text-xl">
-            At Speed Plus Physio, we combine expert care with personalized treatment plans to get you back to your best, faster.
+            At Speed Plus Physiotherapy, we combine expert care with personalized treatment plans to get you back to your best, faster.
           </p>
           <Button size="lg" asChild className="rounded-full text-lg">
             <Link href="/book-appointment">

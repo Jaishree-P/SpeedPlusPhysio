@@ -11,7 +11,7 @@ export default function Footer() {
             <Link href="/" className="mb-4 flex items-center gap-2" prefetch={false}>
               <HeartPulse className="h-8 w-8 text-primary" />
               <span className="text-xl font-bold font-headline">
-                Speed Plus Physio
+                Speed Plus Physiotherapy
               </span>
             </Link>
             <p className="text-muted-foreground">
@@ -48,7 +48,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Speed Plus Physio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Speed Plus Physiotherapy. All rights reserved.</p>
         </div>
       </div>
     </footer>

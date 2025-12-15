@@ -40,7 +40,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
           <HeartPulse className="h-8 w-8 text-primary" />
           <span className="text-xl font-bold font-headline text-foreground">
-            Speed Plus Physio
+            Speed Plus Physiotherapy
           </span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
@@ -71,7 +71,7 @@ export default function Header() {
                 <Link href="/" className="flex items-center gap-2" onClick={closeMobileMenu}>
                   <HeartPulse className="h-8 w-8 text-primary" />
                   <span className="text-xl font-bold font-headline">
-                    Speed Plus Physio
+                    Speed Plus Physiotherapy
                   </span>
                 </Link>
                 <nav className="flex flex-col gap-4">
