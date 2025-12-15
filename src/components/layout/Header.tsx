@@ -32,18 +32,20 @@ export default function Header() {
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="flex items-center gap-2" prefetch={false}>
+        <Link href="/" className="flex flex-shrink-0 items-center gap-2" prefetch={false}>
           <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
           <span className="text-xl font-bold font-headline text-foreground">
             Speed Plus Physiotherapy
           </span>
         </Link>
 
-        <div className="hidden md:block">
-          <Image src="/header-image.png" alt="Header Image" width={120} height={32} className="object-contain" />
+        <div className="flex-1 flex justify-center">
+            <div className="hidden md:block">
+            <Image src="/header-image.png" alt="Header Image" width={100} height={26} className="object-contain" />
+            </div>
         </div>
-
-        <div className="flex items-center gap-4">
+        
+        <div className="flex flex-shrink-0 items-center gap-4">
           <Button asChild className="hidden md:inline-flex rounded-full">
             <Link href="/book-appointment">
               Book Appointment
