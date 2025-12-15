@@ -1,11 +1,14 @@
 import HeroSection from '@/components/sections/HeroSection';
 import AboutDoctorSection from '@/components/sections/AboutDoctorSection';
+import AnimatedSection from '@/components/sections/AnimatedSection';
 
 export default function Home() {
   return (
     <>
       <HeroSection />
-      <AboutDoctorSection />
+      <AnimatedSection>
+        <AboutDoctorSection />
+      </AnimatedSection>
     </>
   );
 }
