@@ -9,7 +9,6 @@ import {
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 const services = [
   {
@@ -35,7 +34,6 @@ const services = [
 ];
 
 export default function ServicesSection() {
-  const whatsappLink = "https://wa.me/1234567890";
   return (
     <section id="services" className="bg-white py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
@@ -76,10 +74,7 @@ export default function ServicesSection() {
         </div>
         <div className="mt-12 text-center">
           <Button size="lg" asChild className="rounded-full">
-             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="mr-2 h-5 w-5" />
-              Book via WhatsApp
-            </a>
+             <Link href="/book-appointment">Book Appointment</Link>
           </Button>
         </div>
       </div>
