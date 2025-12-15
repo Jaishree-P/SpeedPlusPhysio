@@ -40,7 +40,7 @@ export default function Header() {
         </Link>
 
         <div className="hidden md:block">
-          <Image src="/header-image.png" alt="Header Image" width={150} height={40} className="object-contain" />
+          <Image src="/header-image.png" alt="Header Image" width={120} height={32} className="object-contain" />
         </div>
 
         <div className="flex items-center gap-4">
@@ -65,7 +65,7 @@ export default function Header() {
                   </span>
                 </Link>
                 <div className="my-4">
-                  <Image src="/header-image.png" alt="Header Image" width={150} height={50} className="mx-auto object-contain" />
+                  <Image src="/header-image.png" alt="Header Image" width={120} height={32} className="mx-auto object-contain" />
                 </div>
                 <Button asChild size="lg" className="rounded-full">
                   <Link href="/book-appointment" onClick={closeMobileMenu}>
