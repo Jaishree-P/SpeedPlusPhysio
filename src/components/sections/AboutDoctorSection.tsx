@@ -7,7 +7,7 @@ const doctor = {
   id: 'dr-anil-kumar',
   name: 'Dr. Anil Kumar',
   title: 'Lead Physiotherapist, BPT, MPT (Ortho)',
-  bio: 'Dr. Anil Kumar is a highly experienced and dedicated physiotherapist with over 20 years of practice. He specializes in orthopedic and sports-related injuries, utilizing advanced therapeutic techniques to promote rapid recovery and long-term health. His patient-centered approach ensures that each individual receives personalized care tailored to their unique needs and goals. He is passionate about helping patients regain their mobility and live pain-free lives.',
+  bio: 'With over 20 years of experience, Dr. Anil Kumar is a dedicated physiotherapist specializing in orthopedic and sports injuries. His patient-centered approach ensures personalized care for rapid recovery and long-term health, helping patients regain mobility and live pain-free.',
   specialties: [
     'Spine and Joint Mobilization',
     'High-Intensity Laser Therapy',
