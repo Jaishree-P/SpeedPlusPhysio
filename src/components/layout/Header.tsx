@@ -26,8 +26,7 @@ export default function Header() {
   }, []);
 
   const closeMobileMenu = () => setMobileMenuOpen(false);
-  const whatsappLink = "https://wa.me/1234567890";
-
+  
   return (
     <header
       className={cn(
@@ -58,10 +57,9 @@ export default function Header() {
         </nav>
         <div className="flex items-center gap-4">
           <Button asChild className="hidden md:inline-flex rounded-full">
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="mr-2 h-5 w-5" />
-              Book via WhatsApp
-            </a>
+            <Link href="/book-appointment">
+              Book Appointment
+            </Link>
           </Button>
           <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
             <SheetTrigger asChild>
@@ -91,10 +89,9 @@ export default function Header() {
                   ))}
                 </nav>
                 <Button asChild size="lg" className="rounded-full">
-                  <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
-                     <WhatsappIcon className="mr-2 h-5 w-5" />
-                    Book via WhatsApp
-                  </a>
+                  <Link href="/book-appointment" onClick={closeMobileMenu}>
+                    Book Appointment
+                  </Link>
                 </Button>
               </div>
             </SheetContent>

@@ -7,7 +7,6 @@ import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 export default function HeroSection() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
-  const whatsappLink = "https://wa.me/1234567890";
 
   return (
     <section id="hero" className="relative h-[calc(100vh-5rem)] w-full">
@@ -31,10 +30,9 @@ export default function HeroSection() {
             At Speed Plus Physiotherapy, we combine expert care with personalized treatment plans to get you back to your best, faster.
           </p>
           <Button size="lg" asChild className="rounded-full text-lg">
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="mr-2 h-5 w-5" />
-              Book via WhatsApp
-            </a>
+            <Link href="/book-appointment">
+              Book Appointment
+            </Link>
           </Button>
         </div>
       </div>
