@@ -40,7 +40,7 @@ export default function Header() {
         </Link>
 
         <div className="hidden md:block">
-          <Image src="/header-image.png" alt="Header Image" width={150} height={50} className="object-contain" />
+          <Image src="/header-image.png" alt="Header Image" width={150} height={40} className="object-contain" />
         </div>
 
         <div className="flex items-center gap-4">
