@@ -44,6 +44,11 @@ export default function Header() {
             Speed Plus Physiotherapy
           </span>
         </Link>
+
+        <div className="hidden md:block">
+          <Image src="/header-image.jpeg" alt="Header Image" width={150} height={50} className="object-contain" />
+        </div>
+
         <nav className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (
             <Link
@@ -77,6 +82,9 @@ export default function Header() {
                     Speed Plus Physiotherapy
                   </span>
                 </Link>
+                <div className="my-4">
+                  <Image src="/header-image.jpeg" alt="Header Image" width={150} height={50} className="mx-auto object-contain" />
+                </div>
                 <nav className="flex flex-col gap-4">
                   {navLinks.map((link) => (
                     <Link

@@ -7,6 +7,12 @@
       "imageHint": "physiotherapy clinic"
     },
     {
+      "id": "header-image",
+      "description": "Header image for the website",
+      "imageUrl": "/header-image.jpeg",
+      "imageHint": "header"
+    },
+    {
       "id": "service-sports-rehab",
       "description": "An athlete receiving physiotherapy on their knee.",
       "imageUrl": "https://images.unsplash.com/photo-1754941622117-97957c5d669b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjBwaHlzaW90aGVyYXB5fGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
