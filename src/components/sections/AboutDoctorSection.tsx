@@ -66,7 +66,7 @@ export default function AboutDoctorSection() {
             </p>
           </div>
           
-          <div className="lg:col-span-3 grid grid-cols-1 gap-6">
+          <div className="lg:col-span-3 flex flex-col gap-6">
             <InfoCard title="Specialties" items={doctor.specialties} icon={Stethoscope} />
             <InfoCard title="Qualifications" items={doctor.qualifications} icon={GraduationCap} />
             <InfoCard title="Certifications" items={doctor.certifications} icon={Award} />
