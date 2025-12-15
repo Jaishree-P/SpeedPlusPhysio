@@ -36,7 +36,7 @@ const InfoCard = ({ title, items, icon: Icon }: { title: string; items: string[]
     <ul className="space-y-1.5 text-sm text-muted-foreground">
       {items.map((item) => (
         <li key={item} className="flex items-start gap-2">
-          <CheckCircle2 className="h-4 w-4 text-accent mt-0.5 shrink-0" />
+          <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
           <span>{item}</span>
         </li>
       ))}
@@ -47,11 +47,11 @@ const InfoCard = ({ title, items, icon: Icon }: { title: string; items: string[]
 
 export default function AboutDoctorSection() {
   return (
-    <section id="about-doctor" className="bg-white py-16 md:py-24">
+    <section id="about-doctor" className="bg-background py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col lg:flex-row gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 items-start">
           
-          <div className="lg:w-1/3 flex flex-col items-center lg:items-start text-center lg:text-left lg:sticky lg:top-24">
+          <div className="lg:col-span-2 flex flex-col items-center lg:items-start text-center lg:text-left lg:sticky lg:top-24">
              <Avatar className="h-40 w-40 border-4 border-primary/50 mb-4 shadow-lg">
                 <AvatarImage
                   src="/photo.jpeg"
@@ -61,12 +61,12 @@ export default function AboutDoctorSection() {
             </Avatar>
             <h2 className="font-headline text-3xl font-bold">{doctor.name}</h2>
             <p className="text-primary font-medium text-md">{doctor.title}</p>
-            <p className="mt-4 text-muted-foreground leading-relaxed text-sm">
+            <p className="mt-4 text-muted-foreground leading-relaxed">
               {doctor.bio}
             </p>
           </div>
           
-          <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-1 gap-6">
+          <div className="lg:col-span-3 grid grid-cols-1 gap-6">
             <InfoCard title="Specialties" items={doctor.specialties} icon={Stethoscope} />
             <InfoCard title="Qualifications" items={doctor.qualifications} icon={GraduationCap} />
             <InfoCard title="Certifications" items={doctor.certifications} icon={Award} />
