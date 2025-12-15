@@ -25,7 +25,6 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="/" className="text-muted-foreground hover:text-foreground">Home</Link></li>
               <li><Link href="#about-doctor" className="text-muted-foreground hover:text-foreground">Our Doctor</Link></li>
-              <li><Link href="#services" className="text-muted-foreground hover:text-foreground">Services</Link></li>
               <li><a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">Book Appointment</a></li>
             </ul>
           </div>
