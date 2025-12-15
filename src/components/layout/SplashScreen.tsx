@@ -8,10 +8,10 @@ export default function SplashScreen() {
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-background">
       <div className="animate-pulse">
         <Image 
-          src="/logo.jpeg" 
-          alt="Speed Plus Physiotherapy Logo" 
+          src="/header-image.png" 
+          alt="Speed Plus Physiotherapy" 
           width={120} 
-          height={120} 
+          height={31} 
           priority
         />
       </div>
