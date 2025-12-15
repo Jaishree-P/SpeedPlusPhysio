@@ -12,10 +12,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col items-start">
             <Link href="/" className="mb-4 flex items-center gap-2" prefetch={false}>
-              <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
-              <span className="text-xl font-bold font-headline">
-                Speed Plus Physiotherapy
-              </span>
+              <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={100} height={26} className="object-contain" />
             </Link>
             <p className="text-muted-foreground">
               Your recovery, accelerated. Expert care for a faster return to life.
