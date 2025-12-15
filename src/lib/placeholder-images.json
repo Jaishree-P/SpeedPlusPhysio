@@ -31,22 +31,10 @@
       "imageHint": "geriatric physiotherapy"
     },
     {
-      "id": "therapist-emily-carter",
-      "description": "Professional headshot of Dr. Emily Carter.",
-      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjU2NDY0MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional woman"
-    },
-    {
-      "id": "therapist-ben-adams",
-      "description": "Friendly headshot of Dr. Ben Adams.",
-      "imageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzY1NjgxNDI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional man"
-    },
-    {
-      "id": "therapist-sarah-chen",
-      "description": "Professional headshot of Dr. Sarah Chen.",
-      "imageUrl": "https://images.unsplash.com/photo-1560073742-43ed2dc152aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjB3b21hbiUyMHNtaWxlfGVufDB8fHx8MTc2NTY4MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional woman smile"
+      "id": "dr-anil-kumar",
+      "description": "Portrait of Dr. Anil Kumar, Lead Physiotherapist.",
+      "imageUrl": "https://images.unsplash.com/photo-1620837759372-a3879520481a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjBtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU3MzcyMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man portrait"
     },
     {
       "id": "testimonial-john-d",
