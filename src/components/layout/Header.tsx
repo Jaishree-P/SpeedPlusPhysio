@@ -34,9 +34,6 @@ export default function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
           <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
-          <span className="text-xl font-bold font-headline text-foreground">
-            Speed Plus Physiotherapy
-          </span>
         </Link>
 
         <div className="hidden md:block">
