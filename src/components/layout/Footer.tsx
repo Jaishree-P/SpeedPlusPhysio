@@ -25,7 +25,6 @@ export default function Footer() {
             <h3 className="mb-4 text-lg font-semibold font-headline">Quick Links</h3>
             <ul className="space-y-2">
               <li><Link href="/" className="text-muted-foreground hover:text-primary">Home</Link></li>
-              <li><Link href="#branches" className="text-muted-foreground hover:text-primary">Our Branches</Link></li>
               <li><Link href="#about-doctor" className="text-muted-foreground hover:text-primary">Our Doctor</Link></li>
               <li><Link href="/book-appointment" className="text-muted-foreground hover:text-primary">Book Appointment</Link></li>
             </ul>
