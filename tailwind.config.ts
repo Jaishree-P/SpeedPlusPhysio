@@ -91,7 +91,7 @@ export default {
         },
         'zoom-in': {
           '0%': { transform: 'scale(0.5)', opacity: '0' },
-          '100%': { transform: 'scale(1.5)', opacity: '1' },
+          '100%': { transform: 'scale(2)', opacity: '1' },
         },
         'fade-out': {
           '0%': { opacity: '1' },
