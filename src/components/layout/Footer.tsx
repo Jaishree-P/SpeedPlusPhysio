@@ -1,7 +1,8 @@
 import Link from 'next/link';
-import { HeartPulse, Twitter, Facebook, Instagram } from 'lucide-react';
+import { Twitter, Facebook, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
+import Image from 'next/image';
 
 export default function Footer() {
   const whatsappLink = "https://wa.me/1234567890";
@@ -11,7 +12,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col items-start">
             <Link href="/" className="mb-4 flex items-center gap-2" prefetch={false}>
-              <HeartPulse className="h-8 w-8 text-primary" />
+              <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
               <span className="text-xl font-bold font-headline">
                 Speed Plus Physiotherapy
               </span>

@@ -4,9 +4,9 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, HeartPulse } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -39,7 +39,7 @@ export default function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
-          <HeartPulse className="h-8 w-8 text-primary" />
+          <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
           <span className="text-xl font-bold font-headline text-foreground">
             Speed Plus Physiotherapy
           </span>
@@ -72,7 +72,7 @@ export default function Header() {
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={closeMobileMenu}>
-                  <HeartPulse className="h-8 w-8 text-primary" />
+                  <Image src="/logo.jpeg" alt="Speed Plus Physiotherapy" width={40} height={40} className="h-10 w-10" />
                   <span className="text-xl font-bold font-headline">
                     Speed Plus Physiotherapy
                   </span>
