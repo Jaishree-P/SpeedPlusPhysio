@@ -20,7 +20,7 @@ export default function RootLayout({
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
-    }, 2000); // Total splash screen duration: 1s for header + 1s for logo
+    }, 1000); // Total splash screen duration: 0.5s for header + 0.5s for logo
 
     return () => clearTimeout(timer);
   }, []);
