@@ -1,12 +1,11 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { GraduationCap, CheckCircle2, Award, Stethoscope } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const doctor = {
   id: 'dr-anil-kumar',
   name: 'Dr. Anil Kumar',
   title: 'Lead Physiotherapist, BPT, MPT (Ortho)',
-  bio: 'With 20+ years of experience, Dr. Anil Kumar specializes in orthopedic and sports injuries, using a patient-centered approach for rapid recovery and long-term health.',
+  bio: 'With 20+ years of experience, Dr. Anil Kumar uses a patient-centered approach for rapid recovery and long-term health, specializing in orthopedic and sports injuries.',
   specialties: [
     'Spine and Joint Mobilization',
     'High-Intensity Laser Therapy',
@@ -47,8 +46,6 @@ const InfoCard = ({ title, items, icon: Icon }: { title: string; items: string[]
 
 
 export default function AboutDoctorSection() {
-  const image = PlaceHolderImages.find((p) => p.id === doctor.id);
-
   return (
     <section id="about-doctor" className="bg-white py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
@@ -56,13 +53,10 @@ export default function AboutDoctorSection() {
           
           <div className="lg:w-1/3 flex flex-col items-center lg:items-start text-center lg:text-left lg:sticky lg:top-24">
              <Avatar className="h-40 w-40 border-4 border-primary/50 mb-4 shadow-lg">
-              {image && (
                 <AvatarImage
-                  src={image.imageUrl}
+                  src="/photo.jpeg"
                   alt={doctor.name}
-                  data-ai-hint={image.imageHint}
                 />
-              )}
               <AvatarFallback>{doctor.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
             </Avatar>
             <h2 className="font-headline text-3xl font-bold">{doctor.name}</h2>
@@ -72,7 +66,7 @@ export default function AboutDoctorSection() {
             </p>
           </div>
           
-          <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-1 gap-6">
             <InfoCard title="Specialties" items={doctor.specialties} icon={Stethoscope} />
             <InfoCard title="Qualifications" items={doctor.qualifications} icon={GraduationCap} />
             <InfoCard title="Certifications" items={doctor.certifications} icon={Award} />
