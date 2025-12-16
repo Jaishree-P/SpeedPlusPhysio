@@ -124,14 +124,14 @@ export default function ServicesSection() {
                       className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl cursor-pointer"
                     >
                       {image && (
-                        <div className="relative h-32 w-full bg-gray-100">
+                        <div className="relative aspect-video w-full bg-gray-100">
                           <Image
                             src={image.imageUrl}
                             alt={image.description}
                             fill
                             className={imageFitClass}
                             data-ai-hint={image.imageHint}
-                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 25vw"
                           />
                         </div>
                       )}
