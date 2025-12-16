@@ -117,18 +117,19 @@ export default function ServicesSection() {
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => {
               const image = PlaceHolderImages.find((p) => p.id === service.id);
+              const imageFitClass = service.id === 'service-pediatric-physio' ? 'object-contain' : 'object-cover';
               return (
                  <DialogTrigger asChild key={service.id} onClick={() => setSelectedService(service)}>
                     <Card
                       className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl cursor-pointer"
                     >
                       {image && (
-                        <div className="relative h-48 w-full">
+                        <div className="relative h-48 w-full bg-gray-100">
                           <Image
                             src={image.imageUrl}
                             alt={image.description}
                             fill
-                            className="object-cover"
+                            className={imageFitClass}
                             data-ai-hint={image.imageHint}
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                           />
