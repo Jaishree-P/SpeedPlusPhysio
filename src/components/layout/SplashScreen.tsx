@@ -30,7 +30,7 @@ export default function SplashScreen({ onAnimationEnd }: { onAnimationEnd: () =>
         isVanishing ? 'opacity-0' : 'opacity-100'
       )}
     >
-      <div className="animate-zoom-in-out">
+      <div className="animate-zoom-in-out flex items-center justify-center">
         <Image
           src="/header-image.png"
           alt="Speed Plus Physiotherapy"
