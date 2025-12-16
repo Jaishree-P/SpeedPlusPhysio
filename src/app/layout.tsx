@@ -6,7 +6,6 @@ import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/Header';
-import Footer from '@/components/layout/Footer';
 import { useState, useEffect } from 'react';
 import SplashScreen from '@/components/layout/SplashScreen';
 import { Button } from '@/components/ui/button';
@@ -43,7 +42,6 @@ export default function RootLayout({
         <div className={cn(loading ? 'opacity-0' : 'opacity-100 transition-opacity duration-500')}>
           <Header />
           <main className="flex-1">{children}</main>
-          <Footer />
           <Toaster />
           <Button
             asChild
