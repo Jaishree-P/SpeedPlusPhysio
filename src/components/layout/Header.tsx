@@ -6,6 +6,8 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Menu, Home, Info, Phone } from 'lucide-react';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -18,6 +20,23 @@ export default function Header() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const navLinks = (
+    <>
+      <Link href="/" className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
+        <Home className="h-4 w-4" />
+        <span>Home</span>
+      </Link>
+      <Link href="#about-doctor" className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
+        <Info className="h-4 w-4" />
+        <span>About Doctor</span>
+      </Link>
+      <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
+        <Phone className="h-4 w-4" />
+        <span>Contact</span>
+      </Link>
+    </>
+  );
 
   return (
     <header
@@ -32,19 +51,44 @@ export default function Header() {
         <Link href="/" className="flex flex-shrink-0 items-center gap-2" prefetch={false}>
            <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={100} height={26} className="object-contain" />
         </Link>
+        
+        <div className="hidden md:flex flex-grow items-center justify-center gap-8">
+            {navLinks}
+        </div>
 
-        <div className="flex-1 flex justify-center">
-            <div className="hidden md:block">
+        <div className="flex items-center gap-2">
+            <Button asChild className="rounded-full hidden md:flex">
+                <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                Book Appointment
+                </a>
+            </Button>
+            <div className="md:hidden">
+            <Sheet>
+                <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                    <Menu className="h-6 w-6" />
+                    <span className="sr-only">Open Menu</span>
+                </Button>
+                </SheetTrigger>
+                <SheetContent side="right">
+                <div className="flex flex-col gap-6 p-6">
+                    <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false}>
+                        <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={100} height={26} className="object-contain" />
+                    </Link>
+                    <nav className="flex flex-col gap-4">
+                        {navLinks}
+                    </nav>
+                    <Button asChild className="rounded-full mt-6">
+                        <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                        Book Appointment
+                        </a>
+                    </Button>
+                </div>
+                </SheetContent>
+            </Sheet>
             </div>
         </div>
-        
-        <div className="flex flex-shrink-0 items-center gap-4">
-          <Button asChild className="rounded-full">
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              Book Appointment
-            </a>
-          </Button>
-        </div>
+
       </div>
     </header>
   );
