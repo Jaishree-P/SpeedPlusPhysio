@@ -124,7 +124,7 @@ export default function ServicesSection() {
                       className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl cursor-pointer"
                     >
                       {image && (
-                        <div className="relative h-40 w-full bg-gray-100">
+                        <div className="relative h-32 w-full bg-gray-100">
                           <Image
                             src={image.imageUrl}
                             alt={image.description}
