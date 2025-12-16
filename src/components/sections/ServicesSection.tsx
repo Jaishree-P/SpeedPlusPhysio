@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import {
   Card,
@@ -7,39 +8,88 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
+import { Check } from 'lucide-react';
 
 const services = [
   {
     id: 'service-neuro-physio',
     title: 'Neuro Physiotherapy',
-    description: "Targeted therapy for neurological conditions like stroke, MS, and Parkinson's to improve function and quality of life.",
+    description:
+      "Targeted therapy for neurological conditions to improve function and quality of life.",
+    details: [
+      'Stroke, spinal cord injury',
+      'Brain tumor or injury',
+      'Nerve injury',
+      'Other genetic and degenerative condition',
+    ],
   },
   {
     id: 'service-ortho-physio',
     title: 'Ortho Physiotherapy',
-    description: 'Specialized programs for musculoskeletal issues, including joint pain, back pain, and post-fracture recovery.',
+    description:
+      'Specialized programs for musculoskeletal issues, including joint pain and post-fracture recovery.',
+    details: [
+        'Bone and joint pain',
+        'Cartilage injury',
+        'Ligaments and tendon injury',
+        'Arthritis and musculoskeletal disease',
+        'Orthopaedic trauma and post operative physiotherapy',
+        'Joint replacement physiotherapy'
+    ]
   },
   {
     id: 'service-womens-health',
     title: "Women's Health Physiotherapy",
-    description: 'Dedicated care for issues like pelvic pain, prenatal and postnatal recovery, and incontinence.',
+    description:
+      'Dedicated care for issues like pelvic pain, prenatal and postnatal recovery, and incontinence.',
+    details: [
+        'Incontinence treatment',
+        'Pelvic floor assessment and treatment',
+        'Pelvic organ prolapse and treatment',
+        'Diastasis recti',
+        'Antenatal and postnatal physiotherapy'
+    ]
   },
   {
     id: 'service-pain-management',
     title: 'Pain Management Therapy',
-    description: 'Advanced techniques to alleviate chronic pain, reduce inflammation, and improve your overall comfort and mobility.',
+    description:
+      'Advanced techniques to alleviate chronic pain, reduce inflammation, and improve comfort and mobility.',
+    details: [
+        'Neck and back pain',
+        'Tennis and golfers elbow',
+        'Chronic strains and sprains',
+        'Sciatic pain',
+        'Hip impingement',
+        'Spondylitis'
+    ]
   },
-   {
+  {
     id: 'service-pediatric-physio',
     title: 'Pediatric Physiotherapy',
-    description: 'Gentle and effective treatment for developmental delays, injuries, and congenital conditions in children.',
+    description:
+      'Gentle and effective treatment for developmental delays, injuries, and congenital conditions in children.',
+    details: [
+        'Cerebral palsy',
+        'Developmental delay',
+        'Down syndrome',
+        'Muscular dystrophy',
+        'Walking and balancing issues',
+        'Post fracture stiffness'
+    ]
   },
 ];
 
 export default function ServicesSection() {
-  const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
+  const whatsappLink =
+    "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
 
   return (
     <section id="services" className="bg-white py-16 md:py-24">
@@ -49,14 +99,18 @@ export default function ServicesSection() {
             Our Specialized Services
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            We offer a comprehensive range of physiotherapy services tailored to your individual needs.
+            We offer a comprehensive range of physiotherapy services tailored to
+            your individual needs.
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => {
             const image = PlaceHolderImages.find((p) => p.id === service.id);
             return (
-              <Card key={service.title} className="overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl">
+              <Card
+                key={service.title}
+                className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl"
+              >
                 {image && (
                   <div className="relative h-48 w-full">
                     <Image
@@ -70,10 +124,27 @@ export default function ServicesSection() {
                   </div>
                 )}
                 <CardHeader>
-                  <CardTitle className="font-headline">{service.title}</CardTitle>
+                  <CardTitle className="font-headline">
+                    {service.title}
+                  </CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <CardDescription>{service.description}</CardDescription>
+                <CardContent className="flex flex-grow flex-col">
+                  <CardDescription className="flex-grow">{service.description}</CardDescription>
+                  <Accordion type="single" collapsible className="w-full mt-4">
+                    <AccordionItem value="item-1">
+                      <AccordionTrigger>Learn More</AccordionTrigger>
+                      <AccordionContent>
+                        <ul className="space-y-2 text-sm text-muted-foreground">
+                          {service.details.map((detail) => (
+                            <li key={detail} className="flex items-start gap-2">
+                              <Check className="h-4 w-4 text-primary mt-1 shrink-0" />
+                              <span>{detail}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </AccordionContent>
+                    </AccordionItem>
+                  </Accordion>
                 </CardContent>
               </Card>
             );
@@ -81,7 +152,13 @@ export default function ServicesSection() {
         </div>
         <div className="mt-12 text-center">
           <Button size="lg" asChild className="rounded-full">
-             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">Book Appointment</a>
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Appointment
+            </a>
           </Button>
         </div>
       </div>
