@@ -47,12 +47,12 @@ export default function RootLayout({
           <Toaster />
            <Button
             asChild
-            className="fixed bottom-6 right-6 h-16 w-16 rounded-full shadow-2xl z-50"
+            className="fixed bottom-6 right-6 h-16 w-16 rounded-full shadow-2xl z-50 bg-[#25D366] hover:bg-[#1DA851]"
             aria-label="Chat on WhatsApp"
             size="icon"
           >
             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="h-8 w-8" />
+              <WhatsappIcon className="h-8 w-8 text-white" />
             </a>
           </Button>
         </div>
