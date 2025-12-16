@@ -1,4 +1,6 @@
 
+"use client";
+
 import Image from 'next/image';
 import {
   Card,
@@ -9,13 +11,16 @@ import {
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
 import { Check } from 'lucide-react';
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+  DialogDescription,
+} from "@/components/ui/dialog";
+import { useState } from 'react';
 
 const services = [
   {
@@ -87,9 +92,13 @@ const services = [
   },
 ];
 
+type Service = (typeof services)[0];
+
 export default function ServicesSection() {
   const whatsappLink =
     "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
+
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
 
   return (
     <section id="services" className="bg-white py-16 md:py-24">
@@ -103,53 +112,64 @@ export default function ServicesSection() {
             your individual needs.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => {
-            const image = PlaceHolderImages.find((p) => p.id === service.id);
-            return (
-              <Card
-                key={service.title}
-                className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl"
-              >
-                {image && (
-                  <div className="relative h-48 w-full">
-                    <Image
-                      src={image.imageUrl}
-                      alt={image.description}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={image.imageHint}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    />
-                  </div>
-                )}
-                <CardHeader>
-                  <CardTitle className="font-headline">
-                    {service.title}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="flex flex-grow flex-col">
-                  <CardDescription className="flex-grow">{service.description}</CardDescription>
-                  <Accordion type="single" collapsible className="w-full mt-4">
-                    <AccordionItem value="item-1">
-                      <AccordionTrigger>Learn More</AccordionTrigger>
-                      <AccordionContent>
-                        <ul className="space-y-2 text-sm text-muted-foreground">
-                          {service.details.map((detail) => (
-                            <li key={detail} className="flex items-start gap-2">
-                              <Check className="h-4 w-4 text-primary mt-1 shrink-0" />
-                              <span>{detail}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </AccordionContent>
-                    </AccordionItem>
-                  </Accordion>
-                </CardContent>
-              </Card>
-            );
-          })}
-        </div>
+
+        <Dialog>
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => {
+              const image = PlaceHolderImages.find((p) => p.id === service.id);
+              return (
+                 <DialogTrigger asChild key={service.id} onClick={() => setSelectedService(service)}>
+                    <Card
+                      className="flex flex-col overflow-hidden shadow-lg transition-transform hover:scale-105 hover:shadow-xl cursor-pointer"
+                    >
+                      {image && (
+                        <div className="relative h-48 w-full">
+                          <Image
+                            src={image.imageUrl}
+                            alt={image.description}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={image.imageHint}
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                          />
+                        </div>
+                      )}
+                      <CardHeader>
+                        <CardTitle className="font-headline">
+                          {service.title}
+                        </CardTitle>
+                      </CardHeader>
+                      <CardContent className="flex flex-grow flex-col">
+                        <CardDescription className="flex-grow">{service.description}</CardDescription>
+                      </CardContent>
+                    </Card>
+                 </DialogTrigger>
+              );
+            })}
+          </div>
+
+          {selectedService && (
+            <DialogContent className="sm:max-w-[425px]">
+              <DialogHeader>
+                <DialogTitle className="font-headline text-2xl">{selectedService.title}</DialogTitle>
+                <DialogDescription>
+                  {selectedService.description}
+                </DialogDescription>
+              </DialogHeader>
+              <div className="py-4">
+                <ul className="space-y-2 text-sm text-muted-foreground">
+                  {selectedService.details.map((detail) => (
+                    <li key={detail} className="flex items-start gap-3">
+                      <Check className="h-4 w-4 text-primary mt-1 shrink-0" />
+                      <span>{detail}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </DialogContent>
+          )}
+        </Dialog>
+
         <div className="mt-12 text-center">
           <Button size="lg" asChild className="rounded-full">
             <a
