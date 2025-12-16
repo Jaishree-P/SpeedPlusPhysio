@@ -1,13 +1,11 @@
 
 "use client";
 
-import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { cn } from '@/lib/utils';
 
 export default function SplashScreen() {
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-background animate-fade-out">
+    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-background animate-fade-out animation-delay-1000">
       <div className="animate-zoom-in">
         <Image 
           src="/header-image.png" 
