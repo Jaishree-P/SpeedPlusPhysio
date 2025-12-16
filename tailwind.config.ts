@@ -91,7 +91,8 @@ export default {
         },
         'zoom-in-out': {
           '0%': { transform: 'scale(1)', opacity: '1' },
-          '100%': { transform: 'scale(10)', opacity: '1' },
+          '50%': { transform: 'scale(3)', opacity: '1' },
+          '100%': { transform: 'scale(3)', opacity: '0' },
         },
          marquee: {
           '0%': { transform: 'translateX(0%)' },
@@ -105,9 +106,9 @@ export default {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'zoom-in-out': 'zoom-in-out 1s ease-out forwards',
-        'marquee': 'marquee 40s linear infinite',
-        'marquee-reverse': 'marquee-reverse 40s linear infinite',
+        'zoom-in-out': 'zoom-in-out 1.5s ease-out forwards',
+        'marquee': 'marquee 80s linear infinite',
+        'marquee-reverse': 'marquee-reverse 80s linear infinite',
       },
     },
   },

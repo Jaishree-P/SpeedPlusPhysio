@@ -29,7 +29,7 @@ export default function ModalitiesSection() {
         </div>
       </div>
       <div className="mt-12 w-full overflow-hidden space-y-4">
-        <div className="flex animate-[marquee_1s_linear_infinite] hover:[animation-play-state:paused]">
+        <div className="flex animate-marquee hover:[animation-play-state:paused]">
           {extendedModalities.map((modality, index) => (
             <Badge 
               key={`row1-${modality}-${index}`}
@@ -40,7 +40,7 @@ export default function ModalitiesSection() {
             </Badge>
           ))}
         </div>
-         <div className="flex animate-[marquee-reverse_1s_linear_infinite] hover:[animation-play-state:paused]">
+         <div className="flex animate-marquee-reverse hover:[animation-play-state:paused]">
           {extendedModalities2.map((modality, index) => (
             <Badge 
               key={`row2-${modality}-${index}`}
