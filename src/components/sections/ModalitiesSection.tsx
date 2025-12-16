@@ -1,3 +1,4 @@
+
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 
@@ -22,7 +23,7 @@ export default function ModalitiesSection() {
         </div>
       </div>
       <div className="mt-12 w-full overflow-hidden">
-        <div className="flex animate-[marquee_40s_linear_infinite] hover:[animation-play-state:paused]">
+        <div className="flex animate-[marquee_20s_linear_infinite] hover:[animation-play-state:paused]">
           {extendedModalities.map((modality, index) => (
             <Badge 
               key={`${modality}-${index}`} 
