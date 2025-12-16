@@ -90,8 +90,8 @@ export default {
           },
         },
         'zoom-in-out': {
-          '0%': { transform: 'scale(0.5)', opacity: '0' },
-          '100%': { transform: 'scale(1.5)', opacity: '1' },
+          '0%': { transform: 'scale(1)', opacity: '0' },
+          '100%': { transform: 'scale(30)', opacity: '1' },
         },
       },
       animation: {
