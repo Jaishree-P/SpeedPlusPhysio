@@ -8,13 +8,13 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <AnimatedSection>
+      <AnimatedSection direction="left">
         <ServicesSection />
       </AnimatedSection>
-      <AnimatedSection>
+      <AnimatedSection direction="right">
         <ModalitiesSection />
       </AnimatedSection>
-      <AnimatedSection>
+      <AnimatedSection direction="left">
         <AboutDoctorSection />
       </AnimatedSection>
     </>
