@@ -18,11 +18,15 @@ export default function RootLayout({
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    document.documentElement.style.scrollPadding = '0';
     const timer = setTimeout(() => {
       setLoading(false);
     }, 1000); 
 
-    return () => clearTimeout(timer);
+    return () => {
+      document.documentElement.style.scrollPadding = '';
+      clearTimeout(timer);
+    };
   }, []);
 
   return (
