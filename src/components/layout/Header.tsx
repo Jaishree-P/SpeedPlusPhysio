@@ -4,14 +4,11 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
 
   useEffect(() => {
@@ -22,8 +19,6 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const closeMobileMenu = () => setMobileMenuOpen(false);
-  
   return (
     <header
       className={cn(
@@ -44,31 +39,11 @@ export default function Header() {
         </div>
         
         <div className="flex flex-shrink-0 items-center gap-4">
-          <Button asChild className="hidden md:inline-flex rounded-full">
+          <Button asChild className="rounded-full">
             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
               Book Appointment
             </a>
           </Button>
-          <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
-            <SheetTrigger asChild>
-              <Button variant="outline" size="icon" className="md:hidden">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right">
-              <div className="flex flex-col gap-6 p-6 pt-12">
-                <Link href="/" className="flex items-center gap-2 mb-4" onClick={closeMobileMenu}>
-                   <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={120} height={32} className="mx-auto object-contain" />
-                </Link>
-                <Button asChild size="lg" className="rounded-full">
-                  <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
-                    Book Appointment
-                  </a>
-                </Button>
-              </div>
-            </SheetContent>
-          </Sheet>
         </div>
       </div>
     </header>
