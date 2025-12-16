@@ -23,7 +23,7 @@ export default function ModalitiesSection() {
         </div>
       </div>
       <div className="mt-12 w-full overflow-hidden">
-        <div className="flex animate-[marquee_15s_linear_infinite] hover:[animation-play-state:paused]">
+        <div className="flex animate-[marquee_5s_linear_infinite] hover:[animation-play-state:paused]">
           {extendedModalities.map((modality, index) => (
             <Badge 
               key={`${modality}-${index}`} 
