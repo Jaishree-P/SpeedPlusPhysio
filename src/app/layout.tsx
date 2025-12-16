@@ -20,18 +20,6 @@ export default function RootLayout({
   const [loading, setLoading] = useState(true);
   const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
 
-  useEffect(() => {
-    document.documentElement.style.scrollPadding = '0';
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 1000); 
-
-    return () => {
-      document.documentElement.style.scrollPadding = '';
-      clearTimeout(timer);
-    };
-  }, []);
-
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -51,7 +39,7 @@ export default function RootLayout({
           'min-h-screen bg-background font-body text-foreground antialiased'
         )}
       >
-        {loading && <SplashScreen />}
+        {loading && <SplashScreen onAnimationEnd={() => setLoading(false)} />}
         <div className={cn(loading ? 'opacity-0' : 'opacity-100 transition-opacity duration-500')}>
           <Header />
           <main className="flex-1">{children}</main>
