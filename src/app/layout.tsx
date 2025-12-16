@@ -45,7 +45,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
           <Toaster />
-           <Button
+          <Button
             asChild
             className="fixed bottom-6 right-6 h-16 w-16 rounded-full shadow-2xl z-50 bg-[#25D366] hover:bg-[#1DA851]"
             aria-label="Chat on WhatsApp"
