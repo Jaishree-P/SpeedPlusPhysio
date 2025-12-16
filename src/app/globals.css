@@ -88,3 +88,10 @@
     @apply bg-destructive text-destructive-foreground border-transparent;
   }
 }
+
+@layer utilities {
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+  }
+}

@@ -1,4 +1,5 @@
 import { Badge } from '@/components/ui/badge';
+import { cn } from '@/lib/utils';
 
 const modalities = [
   'SWD', 'LWD', 'IRDH', 'UST', 'IFT', 'TENS', 'MST', 'IRR', 'UVR', 'ICT', 'IPT', 
@@ -6,6 +7,8 @@ const modalities = [
 ];
 
 export default function ModalitiesSection() {
+  const extendedModalities = [...modalities, ...modalities];
+
   return (
     <section id="modalities" className="bg-background py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
@@ -17,9 +20,15 @@ export default function ModalitiesSection() {
             We utilize a wide range of state-of-the-art therapeutic modalities to accelerate your recovery.
           </p>
         </div>
-        <div className="mt-12 flex flex-wrap justify-center gap-4">
-          {modalities.map((modality) => (
-            <Badge key={modality} variant="secondary" className="text-base px-4 py-2 rounded-full">
+      </div>
+      <div className="mt-12 w-full overflow-hidden">
+        <div className="flex animate-[marquee_40s_linear_infinite] hover:[animation-play-state:paused]">
+          {extendedModalities.map((modality, index) => (
+            <Badge 
+              key={`${modality}-${index}`} 
+              variant="secondary" 
+              className="text-base px-6 py-2 rounded-full mx-4 flex-shrink-0"
+            >
               {modality}
             </Badge>
           ))}
