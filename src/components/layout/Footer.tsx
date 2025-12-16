@@ -5,7 +5,8 @@ import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 import Image from 'next/image';
 
 export default function Footer() {
-  const whatsappLink = "https://wa.me/1234567890";
+  const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
+  const contactWhatsappLink = "https://wa.me/1234567890";
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-4 py-12 md:px-6">
@@ -23,7 +24,7 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="/" className="text-muted-foreground hover:text-primary">Home</Link></li>
               <li><Link href="#about-doctor" className="text-muted-foreground hover:text-primary">Our Doctor</Link></li>
-              <li><Link href="/book-appointment" className="text-muted-foreground hover:text-primary">Book Appointment</Link></li>
+              <li><a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">Book Appointment</a></li>
             </ul>
           </div>
           <div className="md:justify-self-end">
@@ -44,7 +45,7 @@ export default function Footer() {
                 <a href="#" aria-label="Instagram"><Instagram className="h-5 w-5" /></a>
               </Button>
                <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>
-                <a href={whatsappLink} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><WhatsappIcon className="h-5 w-5" /></a>
+                <a href={contactWhatsappLink} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><WhatsappIcon className="h-5 w-5" /></a>
               </Button>
             </div>
           </div>

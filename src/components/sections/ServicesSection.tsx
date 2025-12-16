@@ -34,6 +34,8 @@ const services = [
 ];
 
 export default function ServicesSection() {
+  const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
+
   return (
     <section id="services" className="bg-white py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
@@ -74,7 +76,7 @@ export default function ServicesSection() {
         </div>
         <div className="mt-12 text-center">
           <Button size="lg" asChild className="rounded-full">
-             <Link href="/book-appointment">Book Appointment</Link>
+             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">Book Appointment</a>
           </Button>
         </div>
       </div>

@@ -11,6 +11,7 @@ import Image from 'next/image';
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -43,9 +44,9 @@ export default function Header() {
         
         <div className="flex flex-shrink-0 items-center gap-4">
           <Button asChild className="hidden md:inline-flex rounded-full">
-            <Link href="/book-appointment">
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
               Book Appointment
-            </Link>
+            </a>
           </Button>
           <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
             <SheetTrigger asChild>
@@ -63,9 +64,9 @@ export default function Header() {
                   <Image src="/header-image.png" alt="Header Image" width={120} height={32} className="mx-auto object-contain" />
                 </div>
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/book-appointment" onClick={closeMobileMenu}>
+                  <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
                     Book Appointment
-                  </Link>
+                  </a>
                 </Button>
               </div>
             </SheetContent>
