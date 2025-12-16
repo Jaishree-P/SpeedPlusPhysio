@@ -114,7 +114,7 @@ export default function ServicesSection() {
         </div>
 
         <Dialog>
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => {
               const image = PlaceHolderImages.find((p) => p.id === service.id);
               const imageFitClass = service.id === 'service-pediatric-physio' ? 'object-contain' : 'object-cover';
