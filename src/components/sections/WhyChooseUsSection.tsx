@@ -6,6 +6,7 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import StaggeredCardGroup from './StaggeredCardGroup';
 
 const features = [
   {
@@ -37,7 +38,7 @@ export default function WhyChooseUsSection() {
             Experience the difference that dedicated, one-on-one physiotherapy makes.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <StaggeredCardGroup className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
           {features.map((feature) => (
             <Card key={feature.title} className="text-center shadow-lg transition-transform hover:-translate-y-2">
               <CardHeader className="items-center">
@@ -51,7 +52,7 @@ export default function WhyChooseUsSection() {
               </CardContent>
             </Card>
           ))}
-        </div>
+        </StaggeredCardGroup>
       </div>
     </section>
   );

@@ -21,6 +21,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { useState } from 'react';
+import StaggeredCardGroup from './StaggeredCardGroup';
 
 const services = [
   {
@@ -114,7 +115,7 @@ export default function ServicesSection() {
         </div>
 
         <Dialog>
-          <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <StaggeredCardGroup className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => {
               const image = PlaceHolderImages.find((p) => p.id === service.id);
               const imageFitClass = service.id.includes('physio') ? 'object-contain' : 'object-cover';
@@ -147,7 +148,7 @@ export default function ServicesSection() {
                  </DialogTrigger>
               );
             })}
-          </div>
+          </StaggeredCardGroup>
 
           {selectedService && (
             <DialogContent className="sm:max-w-[425px]">
