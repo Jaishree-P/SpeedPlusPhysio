@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from 'react';
@@ -56,13 +57,10 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
-              <div className="flex flex-col gap-6 p-6">
-                <Link href="/" className="flex items-center gap-2" onClick={closeMobileMenu}>
+              <div className="flex flex-col gap-6 p-6 pt-12">
+                <Link href="/" className="flex items-center gap-2 mb-4" onClick={closeMobileMenu}>
                    <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={120} height={32} className="mx-auto object-contain" />
                 </Link>
-                <div className="my-4">
-                  <Image src="/header-image.png" alt="Header Image" width={120} height={32} className="mx-auto object-contain" />
-                </div>
                 <Button asChild size="lg" className="rounded-full">
                   <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={closeMobileMenu}>
                     Book Appointment
