@@ -59,7 +59,7 @@ export default function AnimatedSection({ children, className, direction = 'up' 
     <div
       ref={sectionRef}
       className={cn(
-        'transition-all duration-1000 ease-out',
+        'transition-all duration-700 ease-out',
         getAnimationClasses(),
         className
       )}
