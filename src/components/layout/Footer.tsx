@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 export default function Footer() {
   const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
-  const contactWhatsappLink = "https://wa.me/1234567890";
+  const contactWhatsappLink = "https://wa.me/9955995544";
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-4 py-12 md:px-6">
@@ -30,9 +30,8 @@ export default function Footer() {
           <div className="md:justify-self-end">
             <h3 className="mb-4 text-lg font-semibold font-headline">Contact Us</h3>
             <div className="space-y-2 text-muted-foreground">
-              <p>123 Wellness Ave, Health City, 12345</p>
               <p>Email: contact@speedplus.physio</p>
-              <p>Phone: (123) 456-7890</p>
+              <p>Phone: 9955995544</p>
             </div>
             <div className="mt-4 flex space-x-2">
               <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-primary" asChild>

@@ -17,13 +17,6 @@ export default function ContactPage() {
           <div className="space-y-8">
             <h2 className="font-headline text-3xl font-bold">Contact Information</h2>
             <div className="flex items-start gap-4">
-              <MapPin className="h-8 w-8 text-primary mt-1" />
-              <div>
-                <h3 className="font-semibold text-lg">Our Clinic</h3>
-                <p className="text-muted-foreground">123 Wellness Ave, Health City, 12345</p>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
               <Mail className="h-8 w-8 text-primary mt-1" />
               <div>
                 <h3 className="font-semibold text-lg">Email Us</h3>
@@ -34,7 +27,7 @@ export default function ContactPage() {
               <Phone className="h-8 w-8 text-primary mt-1" />
               <div>
                 <h3 className="font-semibold text-lg">Call Us</h3>
-                <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary">(123) 456-7890</a>
+                <a href="tel:9955995544" className="text-muted-foreground hover:text-primary">9955995544</a>
               </div>
             </div>
           </div>
