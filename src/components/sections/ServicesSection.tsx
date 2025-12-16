@@ -12,24 +12,29 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const services = [
   {
-    id: 'service-sports-rehab',
-    title: 'Sports Injury Rehab',
-    description: 'Specialized programs to treat athletic injuries and enhance performance, helping you get back in the game safely.',
+    id: 'service-neuro-physio',
+    title: 'Neuro Physiotherapy',
+    description: "Targeted therapy for neurological conditions like stroke, MS, and Parkinson's to improve function and quality of life.",
   },
   {
-    id: 'service-post-op',
-    title: 'Post-operative Care',
-    description: 'Structured rehabilitation following surgery to restore movement, reduce pain, and ensure a smooth recovery.',
+    id: 'service-ortho-physio',
+    title: 'Ortho Physiotherapy',
+    description: 'Specialized programs for musculoskeletal issues, including joint pain, back pain, and post-fracture recovery.',
   },
   {
-    id: 'service-neuro',
-    title: 'Neurological Physio',
-    description: 'Targeted therapy for conditions like stroke, MS, and Parkinson\'s to improve function and quality of life.',
+    id: 'service-womens-health',
+    title: "Women's Health Physiotherapy",
+    description: 'Dedicated care for issues like pelvic pain, prenatal and postnatal recovery, and incontinence.',
   },
   {
-    id: 'service-geriatric',
-    title: 'Geriatric Physio',
-    description: 'Gentle, effective care for seniors to improve mobility, balance, and independence for healthy aging.',
+    id: 'service-pain-management',
+    title: 'Pain Management Therapy',
+    description: 'Advanced techniques to alleviate chronic pain, reduce inflammation, and improve your overall comfort and mobility.',
+  },
+   {
+    id: 'service-pediatric-physio',
+    title: 'Pediatric Physiotherapy',
+    description: 'Gentle and effective treatment for developmental delays, injuries, and congenital conditions in children.',
   },
 ];
 
@@ -47,7 +52,7 @@ export default function ServicesSection() {
             We offer a comprehensive range of physiotherapy services tailored to your individual needs.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => {
             const image = PlaceHolderImages.find((p) => p.id === service.id);
             return (
@@ -60,7 +65,7 @@ export default function ServicesSection() {
                       fill
                       className="object-cover"
                       data-ai-hint={image.imageHint}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     />
                   </div>
                 )}
