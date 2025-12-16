@@ -91,8 +91,8 @@ export default {
         },
         'zoom-in-out': {
           '0%': { transform: 'scale(0.1)', opacity: '1' },
-          '80%': { transform: 'scale(0.1)', opacity: '1' },
-          '100%': { transform: 'scale(0.1)', opacity: '0' },
+          '80%': { transform: 'scale(1)', opacity: '1' },
+          '100%': { transform: 'scale(1)', opacity: '0' },
         },
          marquee: {
           '0%': { transform: 'translateX(0%)' },
@@ -107,8 +107,8 @@ export default {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'zoom-in-out': 'zoom-in-out 1.5s ease-out forwards',
-        'marquee': 'marquee 15s linear infinite',
-        'marquee-reverse': 'marquee-reverse 15s linear infinite',
+        'marquee': 'marquee 12s linear infinite',
+        'marquee-reverse': 'marquee-reverse 12s linear infinite',
       },
     },
   },
