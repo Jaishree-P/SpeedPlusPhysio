@@ -15,13 +15,13 @@
     {
       "id": "service-neuro-physio",
       "description": "Therapist assisting a patient with neurological rehabilitation exercises.",
-      "imageUrl": "https://images.unsplash.com/photo-1730207359542-e8d4f00d7f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZXVyb2xvZ2ljYWwlMjBwaHlzaW90aGVyYXB5fGVufDB8fHx8MTc2NTg2NTU3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "/Neuro Physiotherapy.png",
       "imageHint": "neurological physiotherapy"
     },
     {
       "id": "service-ortho-physio",
       "description": "An athlete receiving physiotherapy on their knee.",
-      "imageUrl": "https://images.unsplash.com/photo-1582380330092-636f9aff6aaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvcnRob3BlZGljJTIwcGh5c2lvdGhlcmFweXxlbnwwfHx8fDE3NjU4NjU1NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "/Ortho Physiotherapy.png",
       "imageHint": "orthopedic physiotherapy"
     },
     {

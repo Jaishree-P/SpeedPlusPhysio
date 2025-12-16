@@ -117,7 +117,7 @@ export default function ServicesSection() {
           <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => {
               const image = PlaceHolderImages.find((p) => p.id === service.id);
-              const imageFitClass = service.id === 'service-pediatric-physio' ? 'object-contain' : 'object-cover';
+              const imageFitClass = service.id.includes('physio') ? 'object-contain' : 'object-cover';
               return (
                  <DialogTrigger asChild key={service.id} onClick={() => setSelectedService(service)}>
                     <Card
