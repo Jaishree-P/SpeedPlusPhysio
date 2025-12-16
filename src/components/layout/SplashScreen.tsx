@@ -26,7 +26,7 @@ export default function SplashScreen({ onAnimationEnd }: { onAnimationEnd: () =>
   return (
     <div
       className={cn(
-        "fixed inset-0 z-[100] flex items-start justify-center bg-background transition-opacity duration-500 pt-20",
+        "fixed inset-0 z-[100] flex items-start bg-background transition-opacity duration-500 pt-20 pl-10",
         isVanishing ? 'opacity-0' : 'opacity-100'
       )}
     >
