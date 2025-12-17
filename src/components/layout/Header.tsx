@@ -41,6 +41,10 @@ export default function Header() {
         <Phone className="h-4 w-4" />
         <span>{phoneNumber}</span>
       </a>
+      <a href={googleMapsLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
+            <MapPin className="h-4 w-4" />
+            <span className="truncate">{address}</span>
+      </a>
     </>
   );
 
@@ -53,14 +57,6 @@ export default function Header() {
           : 'bg-transparent'
       )}
     >
-       <div className="bg-secondary/50">
-        <div className="container mx-auto flex h-10 items-center justify-center px-4 md:px-6">
-          <a href={googleMapsLink} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary">
-            <MapPin className="h-4 w-4" />
-            <span className="truncate">{address}</span>
-          </a>
-        </div>
-      </div>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex flex-shrink-0 items-center gap-2" prefetch={false}>
            <Image src="/header-image.png" alt="Speed Plus Physiotherapy" width={100} height={26} className="object-contain" />
