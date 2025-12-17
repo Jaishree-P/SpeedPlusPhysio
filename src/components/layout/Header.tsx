@@ -12,6 +12,7 @@ import { Menu, Home, Info, Phone } from 'lucide-react';
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
+  const phoneNumber = "9955995544";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -31,10 +32,10 @@ export default function Header() {
         <Info className="h-4 w-4" />
         <span>About Doctor</span>
       </Link>
-      <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
+      <a href={`tel:${phoneNumber}`} className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2">
         <Phone className="h-4 w-4" />
-        <span>Contact</span>
-      </Link>
+        <span>{phoneNumber}</span>
+      </a>
     </>
   );
 
