@@ -17,8 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [loading, setLoading] = useState(true);
-  const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
-
+  
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -43,16 +42,6 @@ export default function RootLayout({
           <Header />
           <main className="flex-1">{children}</main>
           <Toaster />
-          <Button
-            asChild
-            className="fixed bottom-6 right-6 h-16 w-16 rounded-full shadow-2xl z-50 bg-[#25D366] hover:bg-[#1DA851]"
-            aria-label="Chat on WhatsApp"
-            size="icon"
-          >
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="h-8 w-8 text-white" />
-            </a>
-          </Button>
         </div>
       </body>
     </html>

@@ -27,6 +27,7 @@ export default function HeroSection() {
           </p>
           <Button size="lg" asChild className="rounded-full text-lg">
             <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              <WhatsappIcon className="mr-2 h-6 w-6" />
               Book Appointment
             </a>
           </Button>
