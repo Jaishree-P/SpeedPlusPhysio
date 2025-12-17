@@ -42,15 +42,6 @@ export default function RootLayout({
           <Header />
           <main className="flex-1">{children}</main>
           <Toaster />
-           <a
-            href="https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="fixed bottom-6 right-6 z-50 rounded-full bg-[#25D366] p-3 text-white shadow-lg transition-transform hover:scale-110"
-            aria-label="Chat on WhatsApp"
-          >
-            <WhatsappIcon className="h-8 w-8" />
-          </a>
         </div>
       </body>
     </html>
