@@ -25,12 +25,19 @@ export default function HeroSection() {
           <p className="mx-auto mb-8 max-w-2xl text-lg text-white/90 md:text-xl">
             Hands-on therapy for a hands-on life. Your path to recovery starts here.
           </p>
-          <Button size="lg" asChild className="rounded-full text-lg">
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <WhatsappIcon className="mr-2 h-6 w-6" />
-              Book Appointment
-            </a>
-          </Button>
+          <div className="flex justify-center items-center gap-4">
+            <Button size="lg" asChild className="rounded-full text-lg">
+              <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                Book Appointment
+              </a>
+            </Button>
+            <Button size="icon" asChild className="rounded-full bg-[#25D366] hover:bg-[#1DA851] text-white">
+              <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                <WhatsappIcon className="h-6 w-6" />
+                <span className="sr-only">Book on WhatsApp</span>
+              </a>
+            </Button>
+          </div>
         </div>
       </div>
     </section>
