@@ -6,17 +6,12 @@ import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/Header';
-import { useState, useEffect } from 'react';
-import SplashScreen from '@/components/layout/SplashScreen';
-import { Button } from '@/components/ui/button';
-import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [loading, setLoading] = useState(true);
   
   return (
     <html lang="en">
@@ -37,8 +32,7 @@ export default function RootLayout({
           'min-h-screen bg-background font-body text-foreground antialiased'
         )}
       >
-        {loading && <SplashScreen onAnimationEnd={() => setLoading(false)} />}
-        <div className={cn('relative', loading ? 'opacity-0' : 'opacity-100 transition-opacity duration-500')}>
+        <div className={cn('relative')}>
           <Header />
           <main className="flex-1">{children}</main>
           <Toaster />
