@@ -19,7 +19,7 @@ export default function RootLayout({
   const [loading, setLoading] = useState(true);
   
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
