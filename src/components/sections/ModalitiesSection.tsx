@@ -7,14 +7,8 @@ const modalities = [
   'WAX THERAPY', 'CPM', 'LASER', 'CRYOTHERAPY'
 ];
 
-const modalitiesRow2 = [
-  'CRYOTHERAPY', 'LASER', 'CPM', 'WAX THERAPY', 'IPT', 'ICT', 'UVR', 'IRR', 'MST', 'TENS', 'IFT', 'UST', 'IRDH', 'LWD', 'SWD'
-];
-
-
 export default function ModalitiesSection() {
   const extendedModalities = [...modalities, ...modalities];
-  const extendedModalities2 = [...modalitiesRow2, ...modalitiesRow2];
 
   return (
     <section id="modalities" className="bg-background py-16 md:py-24">
@@ -33,17 +27,6 @@ export default function ModalitiesSection() {
           {extendedModalities.map((modality, index) => (
             <Badge 
               key={`row1-${modality}-${index}`}
-              variant="secondary" 
-              className="text-base px-6 py-2 rounded-full mx-4 flex-shrink-0"
-            >
-              {modality}
-            </Badge>
-          ))}
-        </div>
-         <div className="flex animate-marquee-reverse hover:[animation-play-state:paused]">
-          {extendedModalities2.map((modality, index) => (
-            <Badge 
-              key={`row2-${modality}-${index}`}
               variant="secondary" 
               className="text-base px-6 py-2 rounded-full mx-4 flex-shrink-0"
             >
