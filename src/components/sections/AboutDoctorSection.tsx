@@ -6,12 +6,6 @@ const doctor = {
   name: 'Dr. Anil Kumar (PT)',
   title: 'Lead Physiotherapist',
   bio: 'With 20+ years of experience, Dr. Anil Kumar uses a patient-centered approach for rapid recovery and long-term health, specializing in orthopedic and sports injuries.',
-  specialties: [
-    'Spine and Joint Mobilization',
-    'High-Intensity Laser Therapy',
-    'Sports Injury Rehabilitation',
-    'Post-operative Care',
-  ],
   qualifications: [
     'BPT',
     'MPT',
@@ -69,8 +63,7 @@ export default function AboutDoctorSection() {
             </p>
           </div>
           
-          <div className="lg:col-span-3 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <InfoCard title="Specialties" items={doctor.specialties} icon={Stethoscope} />
+          <div className="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
             <InfoCard title="Qualifications" items={doctor.qualifications} icon={GraduationCap} />
             <InfoCard title="Certifications" items={doctor.certifications} icon={Award} />
           </div>
