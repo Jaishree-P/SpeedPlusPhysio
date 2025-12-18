@@ -3,8 +3,8 @@ import { GraduationCap, CheckCircle2, Award, Stethoscope } from 'lucide-react';
 
 const doctor = {
   id: 'dr-anil-kumar',
-  name: 'Dr. Anil Kumar',
-  title: 'Lead Physiotherapist, BPT, MPT (Ortho)',
+  name: 'Dr. Anil Kumar (PT)',
+  title: 'Lead Physiotherapist',
   bio: 'With 20+ years of experience, Dr. Anil Kumar uses a patient-centered approach for rapid recovery and long-term health, specializing in orthopedic and sports injuries.',
   specialties: [
     'Spine and Joint Mobilization',
@@ -13,13 +13,16 @@ const doctor = {
     'Post-operative Care',
   ],
   qualifications: [
-    'Bachelor of Physiotherapy (BPT)',
-    'Master of Physiotherapy in Orthopedics (MPT)',
+    'BPT',
+    'MPT',
+    'PG Diploma in Fitness & Sports',
   ],
   certifications: [
-    'Certified Kinesio Taping Practitioner',
-    'Certified in Dry Needling',
-    'Advanced Manual Therapy',
+    'CAPES',
+    'CPRS',
+    'CMT',
+    'CDN',
+    'CEDN',
   ]
 };
 
