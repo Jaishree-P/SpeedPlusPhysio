@@ -9,13 +9,12 @@ export default function HeroSection() {
 
   return (
     <section id="hero" className="relative h-[calc(100vh-5rem)] w-full overflow-hidden bg-black">
-      {/* Centered Foreground Image */}
-      <div className="relative z-10 h-full w-full flex items-center justify-center">
+      <div className="relative z-10 h-full w-full">
         <Image
           src="/WhatsApp Image 2025-12-18 at 2.53.42 PM.jpeg"
           alt="Physiotherapist working with a patient"
           fill
-          className="object-contain"
+          className="object-cover object-center"
           priority
         />
       </div>
