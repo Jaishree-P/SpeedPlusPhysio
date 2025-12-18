@@ -13,10 +13,10 @@ export default function HeroSection() {
         src="/home-bg(2).jpeg"
         alt="Physiotherapist working with a patient"
         fill
-        className="object-cover"
+        className="object-contain"
         priority
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent -z-10" />
       <div className="relative z-10 flex h-full items-end justify-center text-center text-white">
         <div className="container mx-auto px-4 pb-20 md:px-6">
           <h1 className="mb-4 font-headline text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-7xl">
