@@ -13,7 +13,7 @@ export default function HeroSection() {
         src="/WhatsApp Image 2025-12-18 at 2.53.42 PM.jpeg"
         alt="Physiotherapist working with a patient"
         fill
-        className="object-cover"
+        className="object-cover object-top"
         priority
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
