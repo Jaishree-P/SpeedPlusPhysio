@@ -8,17 +8,7 @@ export default function HeroSection() {
   const whatsappLink = "https://wa.me/9955995544?text=Hello!%20I'd%20like%20to%20book%20an%20appointment.%20I%20found%20you%20through%20the%20Speed%20Plus%20Physiotherapy%20website.";
 
   return (
-    <section id="hero" className="relative h-[calc(100vh-5rem)] w-full overflow-hidden">
-      {/* Blurred Background Image */}
-      <Image
-        src="/WhatsApp Image 2025-12-18 at 2.53.42 PM.jpeg"
-        alt=""
-        fill
-        className="object-cover scale-110 blur-lg"
-        aria-hidden="true"
-      />
-      <div className="absolute inset-0 bg-black/50" />
-      
+    <section id="hero" className="relative h-[calc(100vh-5rem)] w-full overflow-hidden bg-black">
       {/* Centered Foreground Image */}
       <div className="relative z-10 h-full w-full flex items-center justify-center">
         <Image
