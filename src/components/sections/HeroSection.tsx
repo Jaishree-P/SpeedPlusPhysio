@@ -14,7 +14,7 @@ export default function HeroSection() {
           src="/WhatsApp Image 2025-12-18 at 2.53.42 PM.jpeg"
           alt="Physiotherapist working with a patient"
           fill
-          className="object-cover object-center"
+          className="object-cover object-top"
           priority
         />
       </div>
