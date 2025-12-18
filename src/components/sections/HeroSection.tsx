@@ -10,7 +10,7 @@ export default function HeroSection() {
   return (
     <section id="hero" className="relative h-[calc(100vh-5rem)] w-full">
       <Image
-        src="/home-bg(2).jpeg"
+        src="/WhatsApp Image 2025-12-18 at 2.53.42 PM.jpeg"
         alt="Physiotherapist working with a patient"
         fill
         className="object-contain"
